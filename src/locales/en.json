@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "home": "Home",
+    "scan": "Scan",
+    "history": "History",
+    "profile": "Profile"
+  },
+  "home": {
+    "hello": "Hello",
+    "summary": "Here's your daily summary",
+    "eaten": "Eaten",
+    "goal": "Goal",
+    "left": "Left",
+    "protein": "Protein",
+    "fat": "Fat",
+    "carbs": "Carbs",
+    "today_meals": "Today's Meals",
+    "add_meal": "Add Meal",
+    "no_meals": "No meals recorded yet",
+    "start_tracking": "Start Tracking"
+  },
+  "camera": {
+    "title": "Food Scanner",
+    "subtitle": "Take a photo to track calories",
+    "tap_to_take": "Tap to take photo",
+    "analyze": "Analyze Food",
+    "analyzing": "Analyzing...",
+    "retake": "Retake",
+    "save": "Save Log",
+    "confidence": "Confidence",
+    "error_analyze": "Failed to analyze image. Please try again."
+  },
+  "history": {
+    "title": "History",
+    "empty": "No history found."
+  },
+  "profile": {
+    "title": "Profile",
+    "email": "Email",
+    "sign_out": "Sign Out",
+    "language": "Language",
+    "select_language": "Select Language"
+  },
+  "auth": {
+    "signin_title": "Sign in to your account",
+    "signin_welcome": "Welcome back to AI Food Calorie Tracker",
+    "signup_title": "Create your account",
+    "signup_subtitle": "Start tracking your healthy life today",
+    "email": "Email address",
+    "password": "Password",
+    "signin_btn": "Sign in",
+    "signup_btn": "Sign up",
+    "signing_in": "Signing in...",
+    "signing_up": "Creating account...",
+    "not_member": "Not a member?",
+    "already_member": "Already a member?",
+    "start_trial": "Start a 14 day free trial",
+    "signin_link": "Sign in"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "home": "首页",
+    "scan": "扫描",
+    "history": "历史",
+    "profile": "我的"
+  },
+  "home": {
+    "hello": "你好",
+    "summary": "这是您的今日概览",
+    "eaten": "已摄入",
+    "goal": "目标",
+    "left": "剩余",
+    "protein": "蛋白质",
+    "fat": "脂肪",
+    "carbs": "碳水",
+    "today_meals": "今日饮食",
+    "add_meal": "添加",
+    "no_meals": "暂无记录",
+    "start_tracking": "开始记录"
+  },
+  "camera": {
+    "title": "食物扫描",
+    "subtitle": "拍照识别卡路里",
+    "tap_to_take": "点击拍照",
+    "analyze": "识别食物",
+    "analyzing": "识别中...",
+    "retake": "重拍",
+    "save": "保存记录",
+    "confidence": "置信度",
+    "error_analyze": "识别失败，请重试。"
+  },
+  "history": {
+    "title": "历史记录",
+    "empty": "暂无历史记录"
+  },
+  "profile": {
+    "title": "个人中心",
+    "email": "邮箱",
+    "sign_out": "退出登录",
+    "language": "语言",
+    "select_language": "选择语言"
+  },
+  "auth": {
+    "signin_title": "登录您的账号",
+    "signin_welcome": "欢迎回来",
+    "signup_title": "创建新账号",
+    "signup_subtitle": "开启您的健康生活",
+    "email": "邮箱地址",
+    "password": "密码",
+    "signin_btn": "登录",
+    "signup_btn": "注册",
+    "signing_in": "登录中...",
+    "signing_up": "注册中...",
+    "not_member": "还没有账号？",
+    "already_member": "已有账号？",
+    "start_trial": "免费注册",
+    "signin_link": "直接登录"
+  }
+}
